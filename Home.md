@@ -406,3 +406,6 @@ WiFI
     * Heart rate tracking
     * Blood oxygen tracking
     * GPS
+
+### 1/22/24
+* Internship kickoff meeting
