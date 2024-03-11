@@ -33,3 +33,59 @@
   * acknowledge what they have said, even if they do not answer your question, or what they say seems out of context – show that you've     * heard them and encourage them to say more about their answer
   * give them simple choices – avoid creating complicated choices or options for them
   * use other ways to communicate – such as rephrasing questions because they cannot answer in the way they used to
+* care tips
+  * establish a routine
+    * provide a sense of security
+    * Establishing a consistent daily routine for activities such as waking up, meals, medication times, and bedtime can help reduce confusion and anxiety. 
+    * Incorporate familiar activities and rituals into the routine to provide comfort and stability.
+  * Create a safe environment
+    * People with dementia may have difficulty with balance, coordination, and judgment, increasing their risk of accidents and falls.
+    * Remove potential hazards such as loose rugs, cluttered walkways, and sharp objects.
+    * Install safety features like handrails in bathrooms and grab bars near toilets and showers.
+    * Consider using locks or alarms on doors and windows to prevent wandering.
+      * have separate alarms that report directly to the app
+  * Encourage Independence
+    * Although dementia may impair cognitive and physical abilities, it's important to support the person's remaining skills and promote independence whenever possible. 
+    * Break tasks into manageable steps, provide visual cues or prompts, and offer assistance only when necessary.
+    * Encouraging independence can help maintain the person's sense of identity and self-esteem.
+  * Use Clear Communication
+    * Dementia can affect language comprehension and expression, making communication challenging.
+    * Use simple, straightforward language and avoid using jargon or complex sentences. 
+    * Speak slowly and clearly, maintaining a calm and gentle tone. 
+    * Use nonverbal cues such as gestures and facial expressions to enhance understanding. 
+    * Allow the person with dementia enough time to process information and respond, being patient and attentive throughout the conversation.
+  * Provide Cognitive Stimulation
+    * Engaging in mentally stimulating activities can help preserve cognitive function and promote a sense of purpose for individuals with dementia.
+    * Offer a variety of activities tailored to the person's interests and abilities, such as puzzles, word games, arts and crafts, or music therapy.
+      * have a list of possible activities on the app
+    * Encourage reminiscence by looking at old photographs or listening to familiar music, which can evoke positive memories and emotions.
+  * Offer Emotional Support
+    * Dementia can be a confusing and frightening experience for both the individual and their caregivers
+    * Validate the person's feelings and emotions, even if they seem irrational or unfounded. 
+    * Show empathy and understanding, using active listening techniques to acknowledge their concerns and fears. 
+    * Reassure the person that they are safe and loved, providing comfort and companionship during moments of distress.
+  * Take Care of Yourself
+    * Caregiving for someone with dementia can be physically and emotionally demanding, leading to caregiver burnout and stress.
+    * Prioritize self-care by setting aside time for relaxation, exercise, and social activities.
+    * Seek support from family members, friends, or support groups who can offer assistance and understanding.
+    * Consider utilizing respite care services to take regular breaks from caregiving responsibilities and prevent caregiver fatigue.
+  * Seek Professional Help
+    * Managing dementia care requires specialized knowledge and expertise. 
+    * Consult healthcare professionals, such as doctors, nurses, social workers, and dementia specialists, for guidance and support. 
+    * They can offer valuable resources, information, and referrals to community services and support groups
+    * Consider joining a dementia caregiver support group to connect with others who are facing similar challenges and share experiences and coping strategies.
+      * Make a section on the app that can be used to connect caregivers together
+        * Make the app available to everyone with the 'extra' features at a subscription price
+  * Monitor Health and Medications
+    * Individuals with dementia may have complex medical needs and require regular monitoring of their health and medications.
+    * Keep track of symptoms, changes in behavior, and any new health concerns.
+    * Attend medical appointments with the person to discuss their care plan and address any questions or concerns.
+    * Ensure that medications are taken as prescribed, following proper dosage instructions and scheduling regular medication reviews with healthcare providers.
+      * app feature where you input the medications, dosage, and schedule, and send notifications when it is time to take each one
+  * Plan for the Future
+    * As dementia progresses, it's important to anticipate and plan for future care needs and preferences.
+    * Discuss advance care planning, including legal and financial matters, with the person and their family members.
+    * Consider creating advance directives, such as a living will or durable power of attorney for healthcare, to outline the person's wishes regarding medical treatment and end-of-life care.
+    * Explore long-term care options, such as assisted living facilities or memory care units, and make arrangements in advance to ensure smooth transitions as care needs change.
+
+
