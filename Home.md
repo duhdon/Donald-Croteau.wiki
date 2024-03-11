@@ -311,3 +311,7 @@
     * Google play store does have quality standards that need to be met before publication, but they are more guidelines than rules
     * The Apple mobile application development program sets a high barrier to entry. Their program fee is 99 dollars per year, and you must adhere to high standards.
 * Google sheet for parts
+
+2/7/24
+* Codecademy work
+* Created GitHub account
