@@ -389,3 +389,20 @@ DuPont, Adidas, Schoeller Textiles, and Toray Industries are currently working o
     * Doesn’t have the analog watch face
     * Requires pricey subscription, not accessible 
     * Rechargeable and detachable batteries for ease of use
+
+### 1/24/24
+* Project proposal 
+* Started list of needed items
+  * [Pulse Oximeter](https://www.seeedstudio.com/MAXREFDES117-HEART-RATE-AND-PULSE-OXIMETRY-MONITOR-p-2762.html?queryID=9aea28e0bcc266eb9a011814830397cc&objectID=411&indexName=bazaar_retailer_products)
+  * [GPS Tracking](https://www.amazon.com/Teyleten-Robot-Dual-Mode-Positioning-Replacement/dp/B09LQDG1HY)
+  * [ECG](https://www.amazon.com/Treedix-Monitor-Measurement-Compatible-Arduino/dp/B0875XW6SS/ref=sr_1_4?keywords=ad8232&qid=1706118934&sr=8-4)
+  * [Accelerometer](https://www.amazon.com/Axis-Accelerometer-Gyroscope-Sensor-Quadcopter/dp/B06XDBFDM5)
+WiFI 
+  * [Button](https://www.sparkfun.com/products/9190) 
+ * Researched other wearable devices
+  * [Fossil Gen 6 Wellness Edition Hybrid Smartwatch Black Silicone](https://www.fossil.com/en-us/products/gen-6-wellness-edition-hybrid-smartwatch-black-silicone/FTW7080.html)
+    * Analog-style watch face
+    * 4+ weeks of battery life
+    * Heart rate tracking
+    * Blood oxygen tracking
+    * GPS
