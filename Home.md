@@ -382,3 +382,10 @@ DuPont, Adidas, Schoeller Textiles, and Toray Industries are currently working o
       * Chose supervised if you need to train a model to make a prediction
       * Choose unsupervised learning if you need to explore data and want to train a model to find a good internal representation
 
+### 1/25/24
+* Researched more wearable devices
+  * [CarePredict Tempo series 3](https://www.carepredict.com/at-home/)
+    * Very similar idea
+    * Doesn’t have the analog watch face
+    * Requires pricey subscription, not accessible 
+    * Rechargeable and detachable batteries for ease of use
