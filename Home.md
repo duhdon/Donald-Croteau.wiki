@@ -287,3 +287,27 @@
       * Libraries simplify the use of otherwise complex code, such as reading a specific sensor, controlling a motor, or connecting to the internet.
       * You can just install a library instead of having to write all the code yourself, include it at the top of your code, and use any of the available functionalities of it.
         * #include <Library.h>
+
+### 2/14/24
+* Mobile app development research
+  * Programming languages for app development include java, swift, C# and HTML5
+  * Many app developers chose to build their apps for Android first because around 70% of smartphones run on Android and the google play store has less restrictions than the Apple app store
+  * Optimization for iOS is simpler because there are fewer devices that use it.
+  * You can either develop two separate native apps, or go hybrid with a write-once-run-anywhere approach. 
+    * Most enterprise apps benefit from native development
+    * Hybrid apps use a single codebase that can function on either platform
+      * Typically coded in a universally recognized language, such as java, javascript, HTML or CSS
+  * One of the first hurdles you need to overcome is the limited resources on mobile devices
+    * Mobile devices have less processing power and memory than desktop computers or enterprise servers
+  * Delivering a great user experience is vital
+    * Starts by understanding that the UI should be simpler than a desktop application
+    * Straightforward design, focused on critical functions 
+    * Designed for touch, must be able to navigate your app easily without excessive tapping
+  * If your app needs more processing than a typical mobile app, consider offloading that processing to the cloud
+  * Through the use of APIs you can connect your app to cloud-based services to provide advanced functionality without slowing your application or straining the device that it is running on
+  * The cloud can be used to integrate features, including Internet of things smart device integration
+  * Before your application can be officially distributed, you need to join the proper developer program
+    * The Android mobile application development program lets you use your existing google account to create a developer account. You pay a 25 dollar fee and submit your application.
+    * Google play store does have quality standards that need to be met before publication, but they are more guidelines than rules
+    * The Apple mobile application development program sets a high barrier to entry. Their program fee is 99 dollars per year, and you must adhere to high standards.
+* Google sheet for parts
