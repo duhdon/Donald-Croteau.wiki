@@ -1,3 +1,38 @@
+### 3/25/24
+* worked on codecademy
+  * conditionals and control flows
+  * functions
+    * Parameters and Arguments
+      * Call and Response
+      * Function Junction
+        * A parameter is a variable that is an input to a function
+        * A function can have any number of parameters.
+        * The values of the parameters passed into a function are known as the arguments.
+    * I Know Kung Fu
+      * A module is a file that contains definitions—including variables and functions—that you can use once it is imported.
+    * Generic Imports
+      * There is a Python module named math that includes a number of useful variables and functions, and sqrt() is one of those functions.
+      * In order to access math, all you need is the import keyword.
+      * When you simply import a module this way, it’s called a generic import.
+    * Function Imports 
+      * It’s possible to import only certain variables or functions from a given module.
+      * Pulling in just a single function from a module is called a function import, and it’s done with the `from` keyword
+    * Universal Imports
+      * If you still want all of the variables and functions in a module but don’t want to have to constantly type math use universal import 
+    * Here Be Dragons
+      * Universal imports may look great on the surface, but they’re not a good idea for one very important reason: they fill your program with a ton of variable and function names without the safety of those names still being associated with the module(s) they came from
+      * Even if your own definitions don’t directly conflict with names from imported modules, if you import * from several modules at once, you won’t be able to figure out which variable or function came from where.
+      * For these reasons, it’s best to stick with either `import module` and type `module.name` or just `import` specific variables and functions from various modules as needed.
+    * `max()`
+      * takes any number of arguments and returns the largest one.
+      * “Largest” can have odd definitions here, so it’s best to use `max()` on integers and floats, where the results are straightforward
+      * For example, `max(1,2,3)` will return `3` (the largest number in the set of arguments).
+    * `min()`
+      * returns the smallest of a given series of arguments.
+    * `abs()`
+      * returns the absolute value of the number it takes as an argument
+    * `type()`
+      * returns the type of the data it receives as an argument.
 ### 3/11/24
 * figured out most important features to work on
   * device
